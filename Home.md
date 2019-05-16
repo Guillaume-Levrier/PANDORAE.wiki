@@ -1,4 +1,4 @@
-<p align="center"><img src="https://repository-images.githubusercontent.com/161150758/eaa85400-65ef-11e9-858c-306b90e00dc5" width="600px" alt="PANDORAE Logo"></p>
+<p align="center"><img src="https://repository-images.githubusercontent.com/161150758/eaa85400-65ef-11e9-858c-306b90e00dc5" alt="PANDORAE Logo"></p>
 
 # PANDORÆ Manual
 This software is a free and open-source **data exploration protocol** designed to investigate science to policy processes. It is available for [Windows](https://anthropos-ecosystems.com/pandorae/PANDORAE-win32-x64.zip), [macOS](https://anthropos-ecosystems.com/pandorae/PANDORAE-darwin-x64.zip) and [Linux](https://anthropos-ecosystems.com/pandorae/PANDORAE-linux-x64.zip) (±100 Mo). 
