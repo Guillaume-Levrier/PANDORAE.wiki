@@ -14,11 +14,11 @@ Before reading this manual extensively, please download PANDORÆ for your platfo
 
 _0.0 [Download](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Download)_
 
-_0.1 Install_
+_0.1 [Install](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Install)_
 
-_0.2 Release Notes_
+_0.2 [Release Notes](https://github.com/Guillaume-Levrier/PANDORAE/releases)_
 
-_0.3 Tutorial_
+_0.3 [Tutorial](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Tutorial)_
 
 _0.4 Themes_
 
