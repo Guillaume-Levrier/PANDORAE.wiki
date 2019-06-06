@@ -7,7 +7,7 @@ Each page of this manual has two main sections:
 * The user section, aimed at students and individuals interested in using PANDORÆ
 * The developer section, aimed at researchers, developers and archivists, who need to understand how it works, what it does to the data, and how to make it suit one’s need for research purposes.
 
-Before reading this manual extensively, please download PANDORÆ for your platform and put it in the folder you usually put your software in. Then start the program and complete the [tutorial](). Once you have completed the tutorial, you will have an idea of what the software does, and to what extent it could suit your needs and ideas.
+Before reading this manual extensively, please download PANDORÆ for your platform and put it in the folder you usually put your software in. Then start the program and complete the [tutorial](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Tutorial). Once you have completed the tutorial, you will have an idea of what the software does, and to what extent it could suit your needs and ideas.
 
  
 ***
