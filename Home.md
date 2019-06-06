@@ -27,7 +27,7 @@ _0.5 Console/logs_
 ***
 
 
-**1.0 Flux + Chaeros**
+**1.0 FLUX+ CHÆROS**
 
 1.1 user
 
