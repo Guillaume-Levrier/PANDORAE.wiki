@@ -10,45 +10,58 @@ Each page of this manual has two main sections:
 Before reading this manual extensively, please download PANDORÆ for your platform and put it in the folder you usually put your software in. Then start the program and complete the [tutorial](). Once you have completed the tutorial, you will have an idea of what the software does, and to what extent it could suit your needs and ideas.
 
  
-_Download_
+***
 
-_Install_
+_0.0 [Download](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Download)_
 
-_Release Notes_
+_0.1 Install_
 
-_Tutorial_
+_0.2 Release Notes_
 
-_Themes_
+_0.3 Tutorial_
 
-_Console/logs_
+_0.4 Themes_
 
-**Flux + Chaeros**
+_0.5 Console/logs_
+ 
+***
 
-user
 
-scopus
+**1.0 Flux + Chaeros**
 
-twitter
+1.1 user
 
-enrichment
+1.2 scopus
 
-csl-json
+ 1.3 twitter
 
-zotero
+1.4 enrichment
 
-system
+1.5 csl-json
 
-**Types**
+1.6 zotero
 
-chronotype
+1.7 system
 
-geotype
+1.8 hyphe
 
-anthropotype
+ 
+***
 
-gazouillotype
 
-mul[type]threader
+**2.0 Types**
 
+2.1 chronotype
+
+2.2 geotype
+
+2.3 anthropotype
+
+2.4 gazouillotype
+
+2.5 mul[type]threader
+
+ 
+***
 
 PANDORÆ is developed and maintained by [Guillaume Levrier](https://mobile.twitter.com/Li_Guilong).
