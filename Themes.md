@@ -36,7 +36,7 @@ Themes can change the style of index.html DOM elements tagged with the "themeCus
 The last property of the object, script, indicates the name of a .js file (without the .js extension) which has to be loaded as a module. The module needs to start itself upon calling. The blood-dragon theme is a good exemple.
 
 ### Document locations
-Theme CSS properties need to be added as a new object in the array contained by json/themes.json file. JS files and potential documents (images/videos/fonts) can be loaded as such. 
+Theme CSS properties need to be added as a new object in the array contained by the json/themes.json file. JS files and potential documents (images/videos/fonts) can be loaded as such. 
 
 ### Security issues
 Since this is a potential security issue, there is no inbuilt graphic interface to load other themes. If you're building a theme and would like it to be featured, please create a pull request on the main repository.
