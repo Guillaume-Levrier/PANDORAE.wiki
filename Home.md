@@ -27,7 +27,7 @@ _0.5 [Main Field / Console / Logs](https://github.com/Guillaume-Levrier/PANDORAE
 ***
 
 
-**1.0 FLUX+ CHÆROS**
+**1.0 FLUX + CHÆROS**
 
 1.1 user
 
@@ -49,7 +49,7 @@ _0.5 [Main Field / Console / Logs](https://github.com/Guillaume-Levrier/PANDORAE
 ***
 
 
-**2.0 Types**
+**2.0 TYPES**
 
 2.1 chronotype
 
