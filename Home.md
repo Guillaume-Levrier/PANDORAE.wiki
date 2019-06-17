@@ -22,7 +22,7 @@ _0.3 [Tutorial](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Tutorial)_
 
 _0.4 [Themes](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Themes)_
 
-_0.5 [Main Field / Console / logs](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Console)_
+_0.5 [Main Field / Console / Logs](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Console)_
  
 ***
 
