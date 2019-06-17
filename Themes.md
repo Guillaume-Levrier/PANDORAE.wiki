@@ -39,4 +39,4 @@ The last property of the object, script, indicates the name of a .js file (witho
 Theme CSS properties need to be added as a new object in the array contained by json/themes.json file. JS files and potential documents (images/videos/fonts) can be loaded as such. 
 
 ### Security issues
-Since this is a potential security issue, there is no inbuilt graphic interface to load other themes. If you're building a theme and would like it to be featured, create a pull request on the main repository.
+Since this is a potential security issue, there is no inbuilt graphic interface to load other themes. If you're building a theme and would like it to be featured, please create a pull request on the main repository.
