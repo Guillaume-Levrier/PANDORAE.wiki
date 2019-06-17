@@ -20,9 +20,9 @@ _0.2 [Release Notes](https://github.com/Guillaume-Levrier/PANDORAE/releases)_
 
 _0.3 [Tutorial](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Tutorial)_
 
-_0.4 Themes_
+_0.4 [Themes](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Themes)_
 
-_0.5 Console/logs_
+_0.5 [Main Field / Console / logs](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Console)_
  
 ***
 
