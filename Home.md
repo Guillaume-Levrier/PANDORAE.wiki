@@ -27,7 +27,7 @@ _0.5 [Main Field / Console / Logs](https://github.com/Guillaume-Levrier/PANDORAE
 ***
 
 
-**1.0 FLUX + CHÆROS**
+**1.0 [FLUX + CHÆROS](https://github.com/Guillaume-Levrier/PANDORAE/wiki/FLUX-&-CHAEROS)**
 
 1.1 user
 
