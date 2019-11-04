@@ -25,6 +25,8 @@ _0.4 [Themes](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Themes)_
 _0.5 [Main Field / Console / Logs](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Main-Field---Console---Logs)_
 
 _0.6 [Extracting SVG/PNG Graphs](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Extracting-static-SVG-&-PNG-graphs)_
+
+_0.7 [Local datasets](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Local-datasets)_
  
 ***
 
