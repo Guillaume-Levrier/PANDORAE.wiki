@@ -25,8 +25,6 @@ _0.4 [Themes](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Themes)_
 _0.5 [Main Field / Console / Logs](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Main-Field---Console---Logs)_
 
 _0.6 [Extracting SVG/PNG Graphs](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Extracting-static-SVG-&-PNG-graphs)_
-
-_0.7 [Local datasets](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Local-datasets)_
  
 ***
 
@@ -35,19 +33,21 @@ _0.7 [Local datasets](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Local-d
 
 1.1 user
 
-1.2 scopus
+1.2 [Local datasets](https://github.com/Guillaume-Levrier/PANDORAE/wiki/Local-datasets)
 
- 1.3 twitter
+1.3 scopus
 
-1.4 enrichment
+1.4 twitter
 
-1.5 csl-json
+1.5 enrichment
 
-1.6 zotero
+1.6 csl-json
 
-1.7 system
+1.7 zotero
 
-1.8 hyphe
+1.8 system
+
+1.9 hyphe
 
  
 ***
